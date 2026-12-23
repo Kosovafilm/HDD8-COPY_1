@@ -1,20 +1,37 @@
-# HDD8-COPY_1 Permbajtja
 -MINORITY/FOLDER
-  1. Burrneshat DCP
-  2. I treturi DCP
-  3. Illyricum DCP
-  4. My Lake DCP
-  5. Year of The Monkey DCP
-  6. Luna Park
-  7. Escort
-  8. Sirin
-  9. The Stork
-      
--QKK DCP SHORT/FOLDER
-   1. Who did you go fishing with
-   2. Keep going
 
-- QKK DCP_2
-   1. Bear Hug
-   2. Bukuria e gomarit
-   3. I have never been on an airplane
+Burrneshat DCP
+Escort
+I treturi DCP
+Illyricum DCP
+Luna Park
+My Lake DCP
+Year of The Monkey DCP
+Sirin
+The Stork
+TheRiver
+Year of The MonkeyDCP
+Dokumentari Skenderbeu ne Shkup.mov
+Dokumentari Skenderbeu ne Shkup.mp4
+I_was_10_years_old (1080p)
+
+-QKK DCP SHORT/FOLDER
+
+A Child
+FRANANDVERKA_DCP_51.dcp
+Keep going
+Who did you go fishing with
+
+
+ -QKK DCP_2
+Bear Hug
+Bukuria e gomarit
+Dua
+I have never been on an airplane
+Karma
+
+-on disk
+Kam dicka per te thene_Henor Haliti
+Lobby Boy (DCDM)
+
+
